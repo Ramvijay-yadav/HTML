@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ButtonDemo</title>
+</head>
+<body>
+    <form>
+        <div>
+            <label for="tpyeText">write anything in your mind:</label>
+            <input type="text" id="tpyeText" name="text"/>
+        </div>
+        <div>
+            <input type="submit" value="send"/>
+        </div>
+        <br/>
+        <div>
+            <label for="UID">User Id</label>
+            <input type="text" id="UID" name="id"/>
+            <input type="reset" value="reset"/>
+            <input type="submit" value="submit"/>
+        </div>
+        <div>
+            <input type="button" value="add to faavourite" />
+        </div><br/><br/>
+        <div>
+            <p>sign your accounts:</p>
+            <label for="userID">UserId</label>
+            <input type="text" id="userID" name="userId"/>
+            <input 
+            type="image" 
+            id="login" 
+            name="image"
+            alt="login"
+            src="https://c772d3d1-64c3-4c6f-9992-f15d1eb7ccf2.mdnplay.dev/shared-assets/images/examples/login-button.png"/>
+        </div>
+        <p>choose your color:</p>
+        <div>
+            <input type="color" id="forground" name="forground" value="#414141"/>
+            <label for="forground">forground color</label>
+        </div>
+        <div>
+            <input type="color" id="background" name="background" value="#ffffff"/>
+            <label for="background">background color</label>
+        </div>
+
+        <div>
+            <label for="file">choose your picture:</label>
+            <input type="file" name="file" id="file" multiple
+            accept=".jpg,.jpeg,.png"/>
+        </div>
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

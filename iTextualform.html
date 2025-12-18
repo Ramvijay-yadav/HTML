@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iframe</title>
+</head>
+<body>
+<form>
+<!--textual inputs-->
+<div>
+<label for="uname">UserName</label>
+<input 
+       type="text"
+       id="uname"
+       name="name"
+       placeholder="UserName"
+       required
+       size="30"
+       minlength="5"
+       maxlength="10"
+       pattern="[a-z]{1,9}"
+       spellcheck="true"
+       /> 
+       <p>only use lowercase and number from 1 to 9.</p>
+</div>  
+<div>
+    <label for="pward">password(minimum 8 characters):</label>
+    <input type="password" name="password" id="pward" placeholder="enter your password"
+    minlength="8" required />
+</div>  
+<br/>   
+<div>
+    <label for="email">Enter your email id:</label>
+    <input type="email" id="email"
+    pattern="example@gmail.com"
+    size="30" required multiple/>
+</div> 
+<br/>
+<div>
+    <label for="url">Enter a https://url :</label>
+    <input type="url" name="url" id="url"
+    placeholder="https://example.com"
+    pattern="https://.*"
+    size="30"
+    required/>
+</div>
+<br/>
+<div>
+<label for="searching">searchAI</label>
+<input type="search" id="searching" name="search"/>
+</div>
+<br/>
+<div>
+    <label for="telNO">Phone No.</label>
+    <input type="tel" id="telNO" name="tel" placeholder="+91"
+    size="10" required/>
+</div>
+<br/>
+<div>
+    <input type="submit" value="sign in"/>
+</div>
+</form>    
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date&Time</title>
+</head>
+<body>
+    <form action="https://example.com">
+        <label>
+            Enter your birthday :
+            <input type="date" name="bday" min="2004-01-01" max="2008-01-01"/>
+        </label><br/>
+        <label for="appointment-time">choose an appointment time</label>
+        <input type="time" id="appointment-time" name="time" min="12:00" max="18:00"/>
+        <small>opening hours 12:00 to 18:00</small>
+        <br/>
+        <label for="party">enter a date and time for your party booking:</label>
+        <input type="datetime-local" id="party" name="partyDate"min="2025-12-26T10:00" value="2025-12-26T10:00"/>
+        <br/>
+        <label for="birthday">enter month and year of own birthday:</label>
+        <input type="month" id="birthday" name="bday"/>
+        <br/>
+        <label for="wyear">enter week and year of own birthday :
+        </label>
+        <input type="week" id="wyear" name="fest"/>
+        <p>
+            <button type="submit">submit</button>
+        </p>
+    </form>
+</body>
+</html>
